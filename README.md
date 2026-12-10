@@ -177,7 +177,7 @@ As a future healthcare manager, I see structured prompting as a useful skill for
 **📚 Course:** Prompt Engineering, AI & ML  
 **🏫 Institution:** Chitkara Business School, Chitkara University  
 **📅 Practical:** Day 1  
-**👤 Author:** Ms. NIDHIKA 
+**👤 Author:** Ms. Reet 
 [Zero_Shot_Prompt_Log .xlsx](https://github.com/user-attachments/files/36117782/Zero_Shot_Prompt_Log.xlsx)
 
 
